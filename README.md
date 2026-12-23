@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Krishna Dangode GitHub Banner">
+</p>
+
 # Hi, I'm Krishna Dangode 👋
 
 ### MCA Student | Python Developer | AI & Machine Learning Enthusiast
