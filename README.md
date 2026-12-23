@@ -46,7 +46,7 @@ I'm currently pursuing my **Master of Computer Applications (MCA)** and passiona
 ### 🤝 Connect With Me
 
 - GitHub: [@krishnadangode1405-creator](https://github.com/krishnadangode1405-creator)
-- LinkedIn:[@krishnadangode-](www.linkedin.com/in/krishnadangode-)
+- LinkedIn: [Krishna Dangode](https://www.linkedin.com/in/krishnadangode-/)
 
 ---
 
