@@ -36,10 +36,12 @@ I'm currently pursuing my **Master of Computer Applications (MCA)** and passiona
 **2. IPL 2025 Auction Data Analysis**
 - Exploratory Data Analysis of IPL auction data.
 - Uses Python, Pandas, NumPy, and visualization libraries.
+- [View Project](https://github.com/krishnadangode1405-creator/IPL-2025-Auction-EDA)
 
 **3. House Price Prediction**
 - Machine learning project using Linear Regression.
 - Built with Python and Scikit-learn.
+- [View Project](https://github.com/krishnadangode1405-creator/House-Price-Prediction)
 
 ### 📊 GitHub Statistics
 
