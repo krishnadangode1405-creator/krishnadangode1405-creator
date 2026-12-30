@@ -45,7 +45,7 @@ I'm currently pursuing my **Master of Computer Applications (MCA)** and passiona
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=krishnadangode1405-creator&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krishnadangode1405-creator&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krishnadangode1405-creator&layout=compact&theme=tokyonight))
 
 ### 🤝 Connect With Me
 
